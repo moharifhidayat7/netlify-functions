@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "puppeteer": "^23.8.0"
+    "chrome-aws-lambda": "^10.1.0",
+    "puppeteer-core": "^23.8.0"
   },
   "devDependencies": {
     "@netlify/functions": "^2.8.2"

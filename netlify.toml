@@ -1,0 +1,5 @@
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "zisi"
+  external_node_modules = ["chrome-aws-lambda", "puppeteer-core"]
+  included_files = ["node_modules/chrome-aws-lambda/**"]
