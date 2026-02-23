@@ -1,0 +1,11 @@
+{
+  "name": "pdf-incit",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer": "^23.8.0"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^2.8.2"
+  }
+}
